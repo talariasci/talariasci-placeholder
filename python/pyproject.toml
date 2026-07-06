@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "talariasci"
+version = "0.0.1"
+description = "Placeholder for Talaria Scientific, a multi-agent harness for computational science (private beta at talariasci.com)."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Talaria Scientific", email = "hello@talariasci.com" }]
+keywords = ["talaria", "scientific-computing", "research", "hpc", "placeholder"]
+classifiers = [
+    "Development Status :: 1 - Planning",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering",
+]
+
+[project.urls]
+Homepage = "https://talariasci.com"
+"Private beta signup" = "https://docs.google.com/forms/d/e/1FAIpQLSdmgoEwtl7zgeoRjpD3au_Sz2eoK44HUgkW6LZV0aBpR4g2IA/viewform"
+Source = "https://github.com/talariasci/talariasci-placeholder"
+
+[project.scripts]
+talariasci = "talariasci:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/talariasci"]

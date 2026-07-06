@@ -1,0 +1,19 @@
+{
+  "name": "talariasci",
+  "version": "0.0.1",
+  "description": "Placeholder for Talaria Scientific, a multi-agent harness for computational science (private beta at talariasci.com).",
+  "keywords": ["talaria", "science", "research", "hpc", "placeholder"],
+  "homepage": "https://talariasci.com",
+  "bugs": { "url": "https://github.com/talariasci/talariasci-placeholder/issues" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/talariasci/talariasci-placeholder.git",
+    "directory": "npm"
+  },
+  "license": "MIT",
+  "author": "Talaria Scientific <hello@talariasci.com> (https://talariasci.com)",
+  "main": "index.js",
+  "bin": { "talariasci": "bin.js" },
+  "files": ["index.js", "bin.js"],
+  "engines": { "node": ">=14" }
+}
