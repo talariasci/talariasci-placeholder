@@ -16,7 +16,10 @@ Rules:
   https://talariasci.com already says. No roadmap, dates, team, or
   product detail. Canonical copy source: https://talariasci.com/index.md
 - **Publish:** `cd python && uv build && uv publish` (needs
-  `UV_PUBLISH_TOKEN`); `cd npm && npm publish` (needs `npm login`).
+  `UV_PUBLISH_TOKEN`); `cd npm && npm publish` (needs `npm login`, and
+  the login session EXPIRES on this box — expect `npm whoami` → 401 and
+  a per-publish `--otp=<code>` on the 2FA account; npm masks missing
+  auth as `E404 PUT`, not 401 — learned 2026-07-07, tauopt-bench claim).
   Same version in both ecosystems.
 
 Vault ops doc: `vault/Projects/Talaria Scientific/launch-setup-plan.md` §D.
