@@ -19,7 +19,9 @@ you.
 
 We believe research tooling should be open, and that integrity
 belongs in the design, not bolted on after. The product will be
-open source and we'll share more of the thinking as we go.
+open source and we are building in the open: real code lands at
+launch (SC26 + NeurIPS, Nov-Dec 2026); the thinking is at
+https://talariasci.com/blog now.
 
 Talaria is in PRIVATE BETA with a small group of researchers.
 Request access if you run computational experiments (PDEs,
