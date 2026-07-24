@@ -20,12 +20,14 @@ the researcher, not an auto-scientist that replaces you.
 
 We believe research tooling should be open, and that integrity belongs
 in the design, not bolted on after. The product will be open source
-and we'll share more of the thinking as we go.
+and we are building in the open: real code lands at launch
+(SC26 + NeurIPS, Nov-Dec 2026), and the thinking is on
+[the blog](https://talariasci.com/blog) now.
 
 ## Private beta
 
 Talaria is in **private beta** with a small group of researchers.
-[**Request access →**](https://docs.google.com/forms/d/e/1FAIpQLSdmgoEwtl7zgeoRjpD3au_Sz2eoK44HUgkW6LZV0aBpR4g2IA/viewform)
+[**Request access →**](https://talariasci.com/signup)
 if you run computational experiments (PDEs, optimization, anything
 that validates on a single GPU) and want in.
 

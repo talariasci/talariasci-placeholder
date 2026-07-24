@@ -23,7 +23,7 @@ and we'll share more of the thinking as we go.
 ## Private beta
 
 Talaria is in **private beta** with a small group of researchers.
-[**Request access →**](https://docs.google.com/forms/d/e/1FAIpQLSdmgoEwtl7zgeoRjpD3au_Sz2eoK44HUgkW6LZV0aBpR4g2IA/viewform)
+[**Request access →**](https://talariasci.com/signup)
 if you run computational experiments (PDEs, optimization, anything
 that validates on a single GPU) and want in.
 

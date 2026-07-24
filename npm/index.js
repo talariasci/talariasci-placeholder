@@ -1,9 +1,7 @@
 'use strict';
 
 const SITE_URL = 'https://talariasci.com';
-const BETA_SIGNUP_URL =
-  'https://docs.google.com/forms/d/e/' +
-  '1FAIpQLSdmgoEwtl7zgeoRjpD3au_Sz2eoK44HUgkW6LZV0aBpR4g2IA/viewform';
+const BETA_SIGNUP_URL = 'https://talariasci.com/signup';
 
 const ABOUT = `\
 Talaria Scientific

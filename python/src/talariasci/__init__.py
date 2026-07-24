@@ -8,10 +8,7 @@ to see what Talaria Scientific is and how to join the private beta.
 __version__ = "0.0.1"
 
 SITE_URL = "https://talariasci.com"
-BETA_SIGNUP_URL = (
-    "https://docs.google.com/forms/d/e/"
-    "1FAIpQLSdmgoEwtl7zgeoRjpD3au_Sz2eoK44HUgkW6LZV0aBpR4g2IA/viewform"
-)
+BETA_SIGNUP_URL = "https://talariasci.com/signup"
 
 ABOUT = f"""\
 Talaria Scientific
