@@ -21,7 +21,7 @@ the researcher, not an auto-scientist that replaces you.
 We believe research tooling should be open, and that integrity belongs
 in the design, not bolted on after. The product will be open source
 and we are building in the open: real code lands at launch
-(SC26 + NeurIPS, Nov-Dec 2026), and the thinking is on
+(NeurIPS 2026, December), and the thinking is on
 [the blog](https://talariasci.com/blog) now.
 
 ## Private beta

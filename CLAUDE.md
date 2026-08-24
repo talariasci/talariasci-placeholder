@@ -1,8 +1,10 @@
 # talariasci-placeholder — operating notes
 
 **This repo is public and has exactly one job:** keep the `talariasci`
-name claimed on PyPI and npm, print the talariasci.com copy, and point
-people at the private-beta signup. It is retired (archived) when the
+and `tauopt` names claimed on PyPI and npm (the tauopt stubs moved here
+2026-08-24 so their published Repository links resolve — the 0.0.1 stubs
+pointed at the private engine repo, a 404 for the public), print the
+talariasci.com copy, and point people at the private-beta signup. It is retired (archived) when the
 real package ships from its own repository.
 
 Rules:
@@ -20,6 +22,7 @@ Rules:
   the login session EXPIRES on this box — expect `npm whoami` → 401 and
   a per-publish `--otp=<code>` on the 2FA account; npm masks missing
   auth as `E404 PUT`, not 401 — learned 2026-07-07, tauopt-bench claim).
-  Same version in both ecosystems.
+  Same version in both ecosystems, per name (`tauopt-python/` +
+  `tauopt-npm/` publish the same way).
 
 Vault ops doc: `vault/Projects/Talaria Scientific/launch-setup-plan.md` §D.

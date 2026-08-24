@@ -5,7 +5,7 @@ open-source release. Run ``talariasci`` (or ``python -m talariasci``)
 to see what Talaria Scientific is and how to join the private beta.
 """
 
-__version__ = "0.0.1"
+__version__ = "0.0.2"
 
 SITE_URL = "https://talariasci.com"
 BETA_SIGNUP_URL = "https://talariasci.com/signup"

@@ -1,0 +1,20 @@
+{
+  "name": "tauopt",
+  "version": "0.0.2",
+  "description": "Optimization tooling from Talaria Scientific (name placeholder ahead of the real engine's release)",
+  "license": "Apache-2.0",
+  "homepage": "https://talariasci.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/talariasci/talariasci-placeholder.git",
+    "directory": "tauopt-npm"
+  },
+  "main": "index.js",
+  "bin": {
+    "tauopt": "index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md"
+  ]
+}
