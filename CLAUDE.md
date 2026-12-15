@@ -1,11 +1,14 @@
 # talariasci-placeholder — operating notes
 
-**This repo is public and has exactly one job:** keep the `talariasci`
-and `tauopt` names claimed on PyPI and npm (the tauopt stubs moved here
+**This repo is public and has exactly one job:** keep the `talariasci`,
+`tauopt`, `talaria-core`, `talaria-pde`, and `talaria-opt` names claimed on
+PyPI (and `talariasci`/`tauopt` on npm; bare `talaria` on PyPI is owned by an
+unrelated third party and stays untouched). The tauopt stubs moved here
 2026-08-24 so their published Repository links resolve — the 0.0.1 stubs
-pointed at the private engine repo, a 404 for the public), print the
-talariasci.com copy, and point people at the private-beta signup. It is retired (archived) when the
-real package ships from its own repository.
+pointed at the private engine repo, a 404 for the public. The
+`talaria-{core,pde,opt}` `0.0.0.dev0` placeholders were added 2026-12-15 ahead
+of the open-source release. Retired (archived) when the real packages ship
+from their own repositories.
 
 Rules:
 

@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "talaria-pde"
+version = "0.0.0.dev0"
+description = "Physics-based surrogate modeling plugin for Talaria Scientific (name placeholder ahead of the open-source release)."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Distributional, Inc.", email = "hello@talariasci.com" }]
+keywords = ["talaria", "pde", "scientific-computing", "research", "placeholder"]
+classifiers = [
+    "Development Status :: 1 - Planning",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering",
+]
+
+[project.urls]
+Homepage = "https://talariasci.com"
+Repository = "https://github.com/talariasci/talariasci-placeholder"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/talaria_pde"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "src/talaria_pde",
+    "README.md",
+    "LICENSE",
+    "pyproject.toml",
+]

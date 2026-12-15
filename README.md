@@ -37,6 +37,11 @@ that validates on a single GPU) and want in.
 |-----|----------|--------|
 | [`python/`](python/) | `pip install talariasci` | `talariasci` |
 | [`npm/`](npm/) | `npm install talariasci` | `npx talariasci` |
+| [`tauopt-python/`](tauopt-python/) | `pip install tauopt` | `tauopt` |
+| [`tauopt-npm/`](tauopt-npm/) | `npm install tauopt` | `npx tauopt` |
+| [`talaria-core-python/`](talaria-core-python/) | `pip install --pre talaria-core` | `python -m talaria_core` |
+| [`talaria-pde-python/`](talaria-pde-python/) | `pip install --pre talaria-pde` | `python -m talaria_pde` |
+| [`talaria-opt-python/`](talaria-opt-python/) | `pip install --pre talaria-opt` | `python -m talaria_opt` |
 
 Both print what you'd read on [talariasci.com](https://talariasci.com)
 plus the private-beta signup link. Package copy mirrors the site as of
